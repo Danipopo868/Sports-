@@ -1,0 +1,270 @@
+{
+  "generated_at": "2026-12-25T21:19:42.043442-06:00",
+  "analysis_date": "2026-12-25",
+  "scan_number": 1,
+  "guarantee": false,
+  "message": "Las probabilidades son estimaciones; ninguna apuesta garantiza ganancias.",
+  "sports": {
+    "MLB": {
+      "games": 0,
+      "quotes": 0,
+      "kalshi_quotes": 0,
+      "remaining_requests": null,
+      "notes": [
+        "No hay partidos disponibles para la fecha analizada."
+      ],
+      "history_summary": {
+        "total": 153,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 3,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [],
+      "recommendation": null,
+      "best_observed": null
+    },
+    "NFL": {
+      "games": 1,
+      "quotes": 0,
+      "kalshi_quotes": 1,
+      "remaining_requests": null,
+      "notes": [
+        "NFL analizado SIN cuotas: la selección se calculó con forma reciente, puntos anotados/permitidos, margen de puntos y enfrentamientos directos (H2H) cuando existen; las cuotas no participaron en la decisión.",
+        "Solo un equipo distinto superó todos los filtros; no se repite el mismo equipo para completar una segunda apuesta."
+      ],
+      "history_summary": {
+        "total": 154,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 4,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [
+        {
+          "sport": "NFL",
+          "game_id": "401873143",
+          "matchup": "Los Angeles Rams @ Seattle Seahawks",
+          "start": "2026-12-26T01:15",
+          "market": "Ganador del partido",
+          "selection": "Seattle Seahawks",
+          "bookmaker": "Kalshi",
+          "decimal_odds": 1.4492753623188408,
+          "model_probability": 0.5501998649043027,
+          "break_even_probability": 0.0,
+          "edge": 0.0,
+          "expected_value": 0.0,
+          "bookmakers": 0,
+          "data_quality": 100,
+          "passes_filters": true,
+          "reasons": [
+            "Filtros NFL: probabilidad >= 55%; historial >= 2 por equipo; calidad >= 50/100",
+            "Modelo NFL sin cuotas: 55.0% para Seattle Seahawks",
+            "Forma Seattle Seahawks: 7-5; Los Angeles Rams: 7-5",
+            "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+            "H2H: sin enfrentamientos recientes utilizables",
+            "Las cuotas no participan en la decisión"
+          ],
+          "kalshi_percent": null
+        }
+      ],
+      "recommendation": {
+        "sport": "NFL",
+        "game_id": "401873143",
+        "matchup": "Los Angeles Rams @ Seattle Seahawks",
+        "start": "2026-12-26T01:15",
+        "market": "Ganador del partido",
+        "selection": "Seattle Seahawks",
+        "bookmaker": "Kalshi",
+        "decimal_odds": 1.4492753623188408,
+        "model_probability": 0.5501998649043027,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NFL: probabilidad >= 55%; historial >= 2 por equipo; calidad >= 50/100",
+          "Modelo NFL sin cuotas: 55.0% para Seattle Seahawks",
+          "Forma Seattle Seahawks: 7-5; Los Angeles Rams: 7-5",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      },
+      "best_observed": {
+        "sport": "NFL",
+        "game_id": "401873143",
+        "matchup": "Los Angeles Rams @ Seattle Seahawks",
+        "start": "2026-12-26T01:15",
+        "market": "Ganador del partido",
+        "selection": "Seattle Seahawks",
+        "bookmaker": "SIN CUOTAS — MODELO NFL",
+        "decimal_odds": 0.0,
+        "model_probability": 0.5501998649043027,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NFL: probabilidad >= 55%; historial >= 2 por equipo; calidad >= 50/100",
+          "Modelo NFL sin cuotas: 55.0% para Seattle Seahawks",
+          "Forma Seattle Seahawks: 7-5; Los Angeles Rams: 7-5",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      }
+    },
+    "NCAAF": {
+      "games": 0,
+      "quotes": 0,
+      "kalshi_quotes": 0,
+      "remaining_requests": null,
+      "notes": [
+        "No hay partidos disponibles para la fecha analizada."
+      ],
+      "history_summary": {
+        "total": 154,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 4,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [],
+      "recommendation": null,
+      "best_observed": null
+    },
+    "NBA": {
+      "games": 2,
+      "quotes": 0,
+      "kalshi_quotes": 1,
+      "remaining_requests": null,
+      "notes": [
+        "NBA | Denver Nuggets @ Golden State Warriors | NO BET: probabilidad 50.8% < 54.0%",
+        "NBA analizado SIN cuotas: la selección se calculó con forma reciente, puntos anotados/permitidos, margen de puntos y enfrentamientos directos (H2H) cuando existen; las cuotas no participaron en la decisión.",
+        "Solo un equipo distinto superó todos los filtros; no se repite el mismo equipo para completar una segunda apuesta."
+      ],
+      "history_summary": {
+        "total": 155,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 5,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [
+        {
+          "sport": "NBA",
+          "game_id": "401909100",
+          "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+          "start": "2026-12-26T01:00Z",
+          "market": "Ganador del partido",
+          "selection": "Minnesota Timberwolves",
+          "bookmaker": "Kalshi",
+          "decimal_odds": 4.166666666666667,
+          "model_probability": 0.5673562513581402,
+          "break_even_probability": 0.0,
+          "edge": 0.0,
+          "expected_value": 0.0,
+          "bookmakers": 0,
+          "data_quality": 100,
+          "passes_filters": true,
+          "reasons": [
+            "Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100",
+            "Modelo NBA sin cuotas: 56.7% para Minnesota Timberwolves",
+            "Forma Minnesota Timberwolves: 7-5; Oklahoma City Thunder: 6-6",
+            "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+            "H2H: sin enfrentamientos recientes utilizables",
+            "Las cuotas no participan en la decisión"
+          ],
+          "kalshi_percent": null
+        }
+      ],
+      "recommendation": {
+        "sport": "NBA",
+        "game_id": "401909100",
+        "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+        "start": "2026-12-26T01:00Z",
+        "market": "Ganador del partido",
+        "selection": "Minnesota Timberwolves",
+        "bookmaker": "Kalshi",
+        "decimal_odds": 4.166666666666667,
+        "model_probability": 0.5673562513581402,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100",
+          "Modelo NBA sin cuotas: 56.7% para Minnesota Timberwolves",
+          "Forma Minnesota Timberwolves: 7-5; Oklahoma City Thunder: 6-6",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      },
+      "best_observed": {
+        "sport": "NBA",
+        "game_id": "401909100",
+        "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+        "start": "2026-12-26T01:00Z",
+        "market": "Ganador del partido",
+        "selection": "Minnesota Timberwolves",
+        "bookmaker": "SIN CUOTAS — MODELO NBA",
+        "decimal_odds": 0.0,
+        "model_probability": 0.5673562513581402,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100",
+          "Modelo NBA sin cuotas: 56.7% para Minnesota Timberwolves",
+          "Forma Minnesota Timberwolves: 7-5; Oklahoma City Thunder: 6-6",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      }
+    }
+  }
+}
