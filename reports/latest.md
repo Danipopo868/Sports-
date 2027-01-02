@@ -1,7 +1,7 @@
 # Reporte del analizador deportivo
 
-Actualizado: **2026-12-27T21:49:22.524341-06:00**
-Fecha deportiva analizada: **2026-12-27**
+Actualizado: **2027-01-01T19:49:34.619320-06:00**
+Fecha deportiva analizada: **2027-01-01**
 Escaneo de la sesión: **#1**
 
 > Las probabilidades son estimaciones. El sistema puede indicar NO APOSTAR y nunca garantiza ganancias.
@@ -16,28 +16,11 @@ Partidos revisados: 0 · Cuotas válidas: 0
 
 ## NFL — Fútbol americano
 
-### APUESTA #1
+**NO APOSTAR**
 
-**APUESTA CON VALOR DETECTADA**
+- No hay partidos disponibles para la fecha analizada.
 
-- Partido: Jacksonville Jaguars @ Dallas Cowboys
-- Mercado: Ganador del partido
-- Selección: **Jacksonville Jaguars**
-- Mejor cuota decimal: **0.00** (Kalshi)
-- Probabilidad estimada: **65.7%**
-- Punto de equilibrio: 0.0%
-- Ventaja calculada: **0.0%**
-- Valor esperado por unidad: **0.0%**
-- Casas comparadas: 0
-- Calidad de datos: 100/100
-- Filtros NFL: probabilidad >= 55%; historial >= 2 por equipo; calidad >= 50/100
-- Modelo NFL sin cuotas: 65.7% para Jacksonville Jaguars
-- Forma Dallas Cowboys: 4-8; Jacksonville Jaguars: 9-3
-- Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo
-- H2H: sin enfrentamientos recientes utilizables
-- Las cuotas no participan en la decisión
-
-Partidos revisados: 1 · Cuotas válidas: 0
+Partidos revisados: 0 · Cuotas válidas: 0
 
 ## NBA — Baloncesto
 
@@ -45,21 +28,42 @@ Partidos revisados: 1 · Cuotas válidas: 0
 
 **APUESTA CON VALOR DETECTADA**
 
-- Partido: Philadelphia 76ers @ LA Clippers
+- Partido: Boston Celtics @ Utah Jazz
 - Mercado: Ganador del partido
-- Selección: **Philadelphia 76ers**
-- Mejor cuota decimal: **1.25** (Kalshi)
-- Probabilidad estimada: **54.8%**
+- Selección: **Boston Celtics**
+- Mejor cuota decimal: **1.32** (Kalshi)
+- Probabilidad estimada: **72.1%**
 - Punto de equilibrio: 0.0%
 - Ventaja calculada: **0.0%**
 - Valor esperado por unidad: **0.0%**
 - Casas comparadas: 0
 - Calidad de datos: 100/100
 - Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100
-- Modelo NBA sin cuotas: 54.8% para Philadelphia 76ers
-- Forma LA Clippers: 2-10; Philadelphia 76ers: 5-7
+- Modelo NBA sin cuotas: 72.1% para Boston Celtics
+- Forma Utah Jazz: 4-8; Boston Celtics: 12-0
 - Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo
 - H2H: sin enfrentamientos recientes utilizables
 - Las cuotas no participan en la decisión
 
-Partidos revisados: 3 · Cuotas válidas: 0
+### APUESTA #2
+
+**APUESTA CON VALOR DETECTADA**
+
+- Partido: LA Clippers @ Toronto Raptors
+- Mercado: Ganador del partido
+- Selección: **Toronto Raptors**
+- Mejor cuota decimal: **1.09** (Kalshi)
+- Probabilidad estimada: **69.6%**
+- Punto de equilibrio: 0.0%
+- Ventaja calculada: **0.0%**
+- Valor esperado por unidad: **0.0%**
+- Casas comparadas: 0
+- Calidad de datos: 100/100
+- Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100
+- Modelo NBA sin cuotas: 69.6% para Toronto Raptors
+- Forma Toronto Raptors: 6-6; LA Clippers: 1-11
+- Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo
+- H2H: sin enfrentamientos recientes utilizables
+- Las cuotas no participan en la decisión
+
+Partidos revisados: 5 · Cuotas válidas: 0

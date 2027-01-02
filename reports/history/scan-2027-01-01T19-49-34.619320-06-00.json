@@ -1,0 +1,296 @@
+{
+  "generated_at": "2027-01-01T19:49:34.619320-06:00",
+  "analysis_date": "2027-01-01",
+  "scan_number": 1,
+  "guarantee": false,
+  "message": "Las probabilidades son estimaciones; ninguna apuesta garantiza ganancias.",
+  "sports": {
+    "MLB": {
+      "games": 0,
+      "quotes": 0,
+      "kalshi_quotes": 0,
+      "remaining_requests": null,
+      "notes": [
+        "No hay partidos disponibles para la fecha analizada."
+      ],
+      "history_summary": {
+        "total": 157,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 7,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [],
+      "recommendation": null,
+      "best_observed": null
+    },
+    "NFL": {
+      "games": 0,
+      "quotes": 0,
+      "kalshi_quotes": 0,
+      "remaining_requests": null,
+      "notes": [
+        "No hay partidos disponibles para la fecha analizada."
+      ],
+      "history_summary": {
+        "total": 157,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 7,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [],
+      "recommendation": null,
+      "best_observed": null
+    },
+    "NCAAF": {
+      "games": 1,
+      "quotes": 0,
+      "kalshi_quotes": 0,
+      "remaining_requests": null,
+      "notes": [
+        "NCAAF analizado SIN cuotas: la selección se calculó con forma reciente, puntos anotados/permitidos, margen de puntos y enfrentamientos directos (H2H) cuando existen; las cuotas no participaron en la decisión.",
+        "Solo un equipo distinto superó todos los filtros; no se repite el mismo equipo para completar una segunda apuesta."
+      ],
+      "history_summary": {
+        "total": 158,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 8,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [
+        {
+          "sport": "NCAAF",
+          "game_id": "401874321",
+          "matchup": "Texas Longhorns @ Wake Forest Demon Deacons",
+          "start": "2027-01-02T21:00",
+          "market": "Ganador del partido",
+          "selection": "Texas Longhorns",
+          "bookmaker": "Kalshi",
+          "decimal_odds": 0.0,
+          "model_probability": 0.5678960004793633,
+          "break_even_probability": 0.0,
+          "edge": 0.0,
+          "expected_value": 0.0,
+          "bookmakers": 0,
+          "data_quality": 100,
+          "passes_filters": true,
+          "reasons": [
+            "Filtros NCAAF: probabilidad >= 55%; historial >= 2 por equipo; calidad >= 50/100",
+            "Modelo NCAAF sin cuotas: 56.8% para Texas Longhorns",
+            "Forma Wake Forest Demon Deacons: 8-4; Texas Longhorns: 10-2",
+            "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+            "H2H: sin enfrentamientos recientes utilizables",
+            "Las cuotas no participan en la decisión"
+          ],
+          "kalshi_percent": null
+        }
+      ],
+      "recommendation": {
+        "sport": "NCAAF",
+        "game_id": "401874321",
+        "matchup": "Texas Longhorns @ Wake Forest Demon Deacons",
+        "start": "2027-01-02T21:00",
+        "market": "Ganador del partido",
+        "selection": "Texas Longhorns",
+        "bookmaker": "Kalshi",
+        "decimal_odds": 0.0,
+        "model_probability": 0.5678960004793633,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NCAAF: probabilidad >= 55%; historial >= 2 por equipo; calidad >= 50/100",
+          "Modelo NCAAF sin cuotas: 56.8% para Texas Longhorns",
+          "Forma Wake Forest Demon Deacons: 8-4; Texas Longhorns: 10-2",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      },
+      "best_observed": {
+        "sport": "NCAAF",
+        "game_id": "401874321",
+        "matchup": "Texas Longhorns @ Wake Forest Demon Deacons",
+        "start": "2027-01-02T21:00",
+        "market": "Ganador del partido",
+        "selection": "Texas Longhorns",
+        "bookmaker": "SIN CUOTAS — MODELO NCAAF",
+        "decimal_odds": 0.0,
+        "model_probability": 0.5678960004793633,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NCAAF: probabilidad >= 55%; historial >= 2 por equipo; calidad >= 50/100",
+          "Modelo NCAAF sin cuotas: 56.8% para Texas Longhorns",
+          "Forma Wake Forest Demon Deacons: 8-4; Texas Longhorns: 10-2",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      }
+    },
+    "NBA": {
+      "games": 5,
+      "quotes": 0,
+      "kalshi_quotes": 2,
+      "remaining_requests": null,
+      "notes": [
+        "NBA | Orlando Magic @ Detroit Pistons | NO BET: probabilidad 52.2% < 54.0%",
+        "NBA | Dallas Mavericks @ Houston Rockets | NO BET: probabilidad 52.4% < 54.0%",
+        "NBA analizado SIN cuotas: la selección se calculó con forma reciente, puntos anotados/permitidos, margen de puntos y enfrentamientos directos (H2H) cuando existen; las cuotas no participaron en la decisión."
+      ],
+      "history_summary": {
+        "total": 160,
+        "resolved": 150,
+        "won": 99,
+        "lost": 44,
+        "ties": 7,
+        "pending": 10,
+        "win_rate": 0.6923076923076923,
+        "financial_operations": 111,
+        "total_staked": 10500.0,
+        "profit_loss": 1104.1,
+        "roi": 0.105152
+      },
+      "error": null,
+      "recommendations": [
+        {
+          "sport": "NBA",
+          "game_id": "401910240",
+          "matchup": "Boston Celtics @ Utah Jazz",
+          "start": "2027-01-02T02:30Z",
+          "market": "Ganador del partido",
+          "selection": "Boston Celtics",
+          "bookmaker": "Kalshi",
+          "decimal_odds": 1.3157894736842106,
+          "model_probability": 0.720813793148207,
+          "break_even_probability": 0.0,
+          "edge": 0.0,
+          "expected_value": 0.0,
+          "bookmakers": 0,
+          "data_quality": 100,
+          "passes_filters": true,
+          "reasons": [
+            "Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100",
+            "Modelo NBA sin cuotas: 72.1% para Boston Celtics",
+            "Forma Utah Jazz: 4-8; Boston Celtics: 12-0",
+            "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+            "H2H: sin enfrentamientos recientes utilizables",
+            "Las cuotas no participan en la decisión"
+          ],
+          "kalshi_percent": null
+        },
+        {
+          "sport": "NBA",
+          "game_id": "401910237",
+          "matchup": "LA Clippers @ Toronto Raptors",
+          "start": "2027-01-02T00:30Z",
+          "market": "Ganador del partido",
+          "selection": "Toronto Raptors",
+          "bookmaker": "Kalshi",
+          "decimal_odds": 1.0869565217391304,
+          "model_probability": 0.6961932910369771,
+          "break_even_probability": 0.0,
+          "edge": 0.0,
+          "expected_value": 0.0,
+          "bookmakers": 0,
+          "data_quality": 100,
+          "passes_filters": true,
+          "reasons": [
+            "Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100",
+            "Modelo NBA sin cuotas: 69.6% para Toronto Raptors",
+            "Forma Toronto Raptors: 6-6; LA Clippers: 1-11",
+            "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+            "H2H: sin enfrentamientos recientes utilizables",
+            "Las cuotas no participan en la decisión"
+          ],
+          "kalshi_percent": null
+        }
+      ],
+      "recommendation": {
+        "sport": "NBA",
+        "game_id": "401910240",
+        "matchup": "Boston Celtics @ Utah Jazz",
+        "start": "2027-01-02T02:30Z",
+        "market": "Ganador del partido",
+        "selection": "Boston Celtics",
+        "bookmaker": "Kalshi",
+        "decimal_odds": 1.3157894736842106,
+        "model_probability": 0.720813793148207,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100",
+          "Modelo NBA sin cuotas: 72.1% para Boston Celtics",
+          "Forma Utah Jazz: 4-8; Boston Celtics: 12-0",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      },
+      "best_observed": {
+        "sport": "NBA",
+        "game_id": "401910240",
+        "matchup": "Boston Celtics @ Utah Jazz",
+        "start": "2027-01-02T02:30Z",
+        "market": "Ganador del partido",
+        "selection": "Boston Celtics",
+        "bookmaker": "SIN CUOTAS — MODELO NBA",
+        "decimal_odds": 0.0,
+        "model_probability": 0.720813793148207,
+        "break_even_probability": 0.0,
+        "edge": 0.0,
+        "expected_value": 0.0,
+        "bookmakers": 0,
+        "data_quality": 100,
+        "passes_filters": true,
+        "reasons": [
+          "Filtros NBA: probabilidad >= 54%; historial >= 3 por equipo; calidad >= 28/100",
+          "Modelo NBA sin cuotas: 72.1% para Boston Celtics",
+          "Forma Utah Jazz: 4-8; Boston Celtics: 12-0",
+          "Forma reciente, puntos anotados/permitidos y margen de puntos incluidos en el modelo",
+          "H2H: sin enfrentamientos recientes utilizables",
+          "Las cuotas no participan en la decisión"
+        ],
+        "kalshi_percent": null
+      }
+    }
+  }
+}
